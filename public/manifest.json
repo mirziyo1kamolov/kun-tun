@@ -1,0 +1,13 @@
+{
+  "name": "ReminderBot",
+  "short_name": "ReminderBot",
+  "description": "Vaqtingizni boshqaring. Muhim narsalarni unutmang.",
+  "start_url": "/today",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F7F2",
+  "theme_color": "#161816",
+  "icons": [
+    { "src": "/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
